@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Video datoteke (prevelike)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+
+# YOLO modeli (preveliki)
+*.pt
+*.engine
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.docx
+~$*
+.DS_Store
