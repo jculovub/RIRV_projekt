@@ -33,3 +33,9 @@ Thumbs.db
 # Misc
 ~$*
 .DS_Store
+
+*.md
+*.yaml
+*.bin
+*.xml
+napravi_docx.py
